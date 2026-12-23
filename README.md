@@ -37,3 +37,44 @@ The target variable is defined as:
 
 ```python
 overspending = monthly_expense_total > monthly_income
+```
+
+---
+
+## 🗂️ Dataset
+
+A personal finance dataset from Kaggle: 3,000 records, 25 columns, 944 users, dated 2019-01-01 to 2023-11-06.
+
+## 🧹 Data Quality
+
+- No missing values and no exact duplicate rows.
+- 72 additional records across repeated user-date combinations. They were investigated and kept, since they were not identical.
+- `actual_savings` equals income minus total expenses, floored at zero, on all rows.
+- `monthly_expense_total` does not match essential plus discretionary spending.
+
+## 📏 Results
+
+| Model (test set) | Accuracy | ROC-AUC | Precision | Recall |
+|---|---|---|---|---|
+| Logistic Regression | 0.783 | 0.524 | 0.00 | 0.00 |
+| Logistic Regression + categorical | 0.783 | 0.496 | 0.00 | 0.00 |
+| Balanced Logistic Regression | 0.503 | 0.495 | 0.22 | 0.51 |
+| Random Forest | 0.783 | 0.492 | 0.00 | 0.00 |
+
+**Conclusion:** with the leakage-controlled features, overspending could not be predicted reliably. ROC-AUC stays close to 0.5, which is no better than chance.
+
+## 📉 Scenario Analysis (overspending rate, %)
+
+| Income quartile | Base | Expenses +10% | Income -10% | Both |
+|---|---|---|---|---|
+| Lowest | 59.2 | 70.1 | 70.9 | 80.1 |
+| Highest | 0.8 | 2.5 | 3.1 | 7.2 |
+| Overall | 21.7 | 30.2 | 31.0 | 40.1 |
+
+This is a descriptive sensitivity test, not a causal analysis.
+
+## ▶️ How to Run
+
+1. `pip install -r requirements.txt`
+2. Save the dataset as `data/personal_finance_tracker_dataset.csv`.
+3. Open `notebooks/personal_finance_analysis.ipynb` and choose **Restart and Run All**.
