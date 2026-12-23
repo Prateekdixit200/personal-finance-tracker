@@ -43,7 +43,7 @@ overspending = monthly_expense_total > monthly_income
 
 ## 🗂️ Dataset
 
-A personal finance dataset from Kaggle: 3,000 records, 25 columns, 944 users, dated 2019-01-01 to 2023-11-06.
+A **synthetic** dataset from Kaggle, [Personal Finance Tracker Dataset](https://www.kaggle.com/datasets/khushikyad001/personal-finance-tracker-dataset) by khushikyad001 (listed as MIT licence): 3,000 records, 25 columns, 944 users, dated 2019-01-01 to 2023-11-06.
 
 📥 [Download the CSV (Google Drive)](https://drive.google.com/file/d/1Jb3zKMYZW5CaGgvFF896NS9OLo_ijkec/view?usp=sharing)
 
@@ -74,6 +74,12 @@ A personal finance dataset from Kaggle: 3,000 records, 25 columns, 944 users, da
 | Overall | 21.7 | 30.2 | 31.0 | 40.1 |
 
 This is a descriptive sensitivity test, not a causal analysis.
+
+## 💡 Project Inspiration
+
+This project was inspired by the [Personal Finance Tracker Dataset on Kaggle](https://www.kaggle.com/datasets/khushikyad001/personal-finance-tracker-dataset/data).
+
+---
 
 ## ▶️ How to Run
 
