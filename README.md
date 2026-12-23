@@ -30,7 +30,9 @@ The analysis follows a structured data science workflow:
 ---
 ## 🎥 Video Walkthrough
 
-▶️ [Watch the project walkthrough (6 min)](https://github.com/user-attachments/assets/d198d9c8-1067-46d4-b5e6-59f194a65baa)
+▶️ [![Watch the project walkthrough (6 min)](<img width="1280" height="720" alt="thumbnail" src="https://github.com/user-attachments/assets/8ad2ad43-44dd-499a-b618-4dd134638e24" />
+)](https://github.com/user-attachments/assets/d198d9c8-1067-46d4-b5e6-59f194a65baa)
+
 
 
 
