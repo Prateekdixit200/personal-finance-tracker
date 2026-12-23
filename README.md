@@ -45,6 +45,8 @@ overspending = monthly_expense_total > monthly_income
 
 A personal finance dataset from Kaggle: 3,000 records, 25 columns, 944 users, dated 2019-01-01 to 2023-11-06.
 
+📥 [Download the CSV (Google Drive)](https://drive.google.com/file/d/1Jb3zKMYZW5CaGgvFF896NS9OLo_ijkec/view?usp=sharing)
+
 ## 🧹 Data Quality
 
 - No missing values and no exact duplicate rows.
@@ -76,5 +78,5 @@ This is a descriptive sensitivity test, not a causal analysis.
 ## ▶️ How to Run
 
 1. `pip install -r requirements.txt`
-2. Save the dataset as `data/personal_finance_tracker_dataset.csv`.
+2. Download the CSV from the link above and save it as `data/personal_finance_tracker_dataset.csv`.
 3. Open `notebooks/personal_finance_analysis.ipynb` and choose **Restart and Run All**.
