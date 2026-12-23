@@ -28,7 +28,10 @@ The analysis follows a structured data science workflow:
 10. 💡 **Interpretation & Conclusion**
 
 ---
+## 🎥 Video Walkthrough
+[![Watch the project walkthrough](https://drive.google.com/file/d/1rTIXcBrbBCZbJITGoYmtUYB_XqAljfaJ/view?usp=sharing)
 
+---
 ## 🎯 Objective
 
 The primary objective is to determine whether available financial and behavioral features can be used to predict whether a financial record represents an **overspending situation**.
